@@ -1378,7 +1378,7 @@ window.PB_PROBLEMS = [
 "area": "Number theory",
 "sub": "",
 "summary": "For positive integers k and l, the two-colour van der Waerden number w(k,l) is the least n such that every red-blue colouring of {1,...,n} contains a red k-term or a blue l-term arithmetic progression; it exists by van der Waerden's theorem, and w(k,l) = w(l,k). The conjecture of Landman and Robertson states that w(k,l) >= w(k+1,l-1) for all k >= l >= 2: along each antidiagonal k + l = s, the numbers do not increase as the pair becomes less balanced. The formal statement colours {0,...,n-1}, which gives the same numbers.",
-"lean": "theorem P115 {k ℓ : ℕ} (hℓ : 2 ≤ ℓ) (hk : ℓ ≤ k) : VdWConcavity k ℓ"
+"lean": "theorem P115 (k ℓ : ℕ) (hn : k ≥ ℓ) (hℓ : ℓ ≥ 2) : vdW_mixed k ℓ (by omega) (by omega) ≥ vdW_mixed (k + 1) (ℓ - 1) (by omega) (by omega)"
 },
 {
 "id": "116",
