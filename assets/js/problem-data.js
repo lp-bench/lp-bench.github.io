@@ -495,13 +495,13 @@ window.PB_PROBLEMS = [
 {
 "id": "042",
 "name": "The Riemann Hypothesis",
-"cat": "open",
+"cat": "research",
 "note": "",
 "resolved": "",
 "msc": "11M26 Nonreal zeros of zeta and L-functions",
-"area": "Graph theory",
-"sub": "Algebraic & spectral graph theory",
-"summary": "The Riemann zeta function, defined for re(s) > 1 by the Dirichlet series sum n^(-s) and extended to the complex plane by analytic continuation, vanishes at the trivial zeros s = -2, -4, -6, .... The Riemann Hypothesis asserts that every other zero — every nontrivial zero, i.e. every s with zeta(s) = 0 that is not a trivial zero and not the pole location s = 1 — lies on the critical line re(s) = 1/2. The formal statement is Mathlib's own definition RiemannHypothesis. The problem has been open since Riemann's 1859 memoir and is one of the Clay Millennium Prize Problems.",
+"area": "Number theory",
+"sub": "",
+"summary": "The Riemann zeta function, defined for re(s) > 1 by the Dirichlet series sum n^(-s) and extended to the complex plane by analytic continuation, vanishes at the trivial zeros s = -2, -4, -6, .... The Riemann Hypothesis asserts that every other zero — every nontrivial zero, i.e. every s with zeta(s) = 0 that is not a trivial zero and not the pole location s = 1 — lies on the critical line re(s) = 1/2. The formal statement is Mathlib's own definition RiemannHypothesis. The problem was open from Riemann's 1859 memoir and is one of the Clay Millennium Prize Problems. On 20 November 2026 Levent Alpöge announced a proof found with Claude, as a Lean development of about 17 million lines that also proves the Generalized Riemann Hypothesis for Dirichlet L-functions; on 25 November 2026 Luke Sernau and colleagues released a rewriting of the same proof in about 76,000 lines. Both were reported to compile with the standard axioms, the shorter one also passing Comparator; no complete human-readable proof exists yet.",
 "lean": "theorem P042 : RiemannHypothesis"
 },
 {
@@ -835,8 +835,8 @@ window.PB_PROBLEMS = [
 "note": "",
 "resolved": "",
 "msc": "03E35 Consistency and independence results; 03E50 Continuum hypothesis and Martin's axiom",
-"area": "Graph theory",
-"sub": "Extremal graph theory",
+"area": "Set theory",
+"sub": "",
 "summary": "First-order ZFC is deep-embedded in Lean: the language has a single binary membership relation, the eight core axioms and the separation and replacement schemas are spelled out as de Bruijn sentences, and CH is the sentence that every subset of P(omega) injects into omega or receives an injection from P(omega). The target is independence: ZFC entails neither CH nor its negation. It is unconditional, since Lean's universes provide models of the embedded ZFC; a kernel-checked proof that ZFC entails CH, or that it entails its negation, would witness an inconsistency of Lean itself. Goedel (1938) and Cohen (1963) supply the two model constructions, and the Flypitch project (Han-van Doorn, CPP 2020) formalized exactly this independence in Lean 3, so the problem is solved-in-principle at research level. Consequence is semantic (Mathlib has no syntactic calculus), which agrees with provability by Goedel completeness.",
 "lean": "theorem P070 : Independent ZFC CH"
 },

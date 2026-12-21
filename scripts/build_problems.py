@@ -39,11 +39,9 @@ AREA_OVERRIDES = {
     "013": ("Graph theory", E),   # Beck-Fiala discrepancy of bounded-degree hypergraphs
     "016": ("Graph theory", A),   # Shao tensor product, the algebra of spectral hypergraph theory
     "041": ("Graph theory", G),   # 3-SAT step in the hardness of planarity for temporal graph sequences
-    "042": ("Graph theory", A),   # Riemann hypothesis; graph analogue via Ihara zeta and Ramanujan graphs
     "053": ("Graph theory", E),   # hypergraph joints (Chao-Yu)
     "065": ("Graph theory", G),   # Kahn-Kalai: chromatic number of a diameter graph
     "067": ("Graph theory", T),   # embedding 2-complexes in 3-space, planarity one dimension up
-    "070": ("Graph theory", E),   # continuum hypothesis; infinite Ramsey theory and partition calculus
     "073": ("Graph theory", N),   # Alon-Tarsi: even vs odd Latin squares (edge colourings of K_{n,n})
     "076": ("Graph theory", A),   # Conway's 99-graph
     "077": ("Graph theory", A),   # 57-regular Moore graph
@@ -60,6 +58,8 @@ AREA_OVERRIDES = {
     "037": ("Group theory", ""),
     "072": ("Combinatorics on words", ""),
     "075": ("Combinatorics on words", ""),
+    "042": ("Number theory", ""),   # Riemann hypothesis (11M26)
+    "070": ("Set theory", ""),   # continuum hypothesis (03E35, 03E50)
     "074": ("Number theory", ""),
     "111": ("Number theory", ""),
     "115": ("Number theory", ""),   # van der Waerden numbers: Ramsey theory on the integers
