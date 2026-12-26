@@ -111,14 +111,14 @@ window.PB_PROBLEMS = [
 {
 "id": "010",
 "name": "Unfriendly Partition Conjecture (universal)",
-"cat": "open",
+"cat": "research",
 "note": "",
 "resolved": "",
 "msc": "05C15 Coloring of graphs and hypergraphs",
 "area": "Graph theory",
 "sub": "",
-"summary": "A partition of the vertices of a graph into two classes is unfriendly if every vertex has at least as many neighbours in the opposite class as in its own. The unfriendly partition conjecture asks whether every countable graph has an unfriendly partition; this can fail for some uncountable graphs and is open for countable ones. This challenge is the countable conjecture itself, with neighbourhood cardinalities compared by injections so that vertices of infinite degree are handled correctly. The source document also poses a transfinite scaled version via an ordinal-bounded 'r-partitioning game' between a Challenger and a Partitioner, conjecturing that the Partitioner always wins on a countable graph.",
-"lean": "theorem P010 : UPConj G"
+"summary": "A partition of the vertices of a graph into two classes is unfriendly if every vertex has at least as many neighbours in the opposite class as in its own. The unfriendly partition conjecture asks whether every countable graph has an unfriendly partition; this can fail for some uncountable graphs, and it was open for countable ones until December 2026, when Goh constructed a countable counterexample with a Lean formalisation, and Ouborny independently another. This challenge asks for a proof of the negation, that some countable graph has no unfriendly partition, with neighbourhood cardinalities compared by injections so that vertices of infinite degree are handled correctly. The source document also poses a transfinite scaled version via an ordinal-bounded 'r-partitioning game' between a Challenger and a Partitioner, conjecturing that the Partitioner always wins on a countable graph.",
+"lean": "theorem P010 : ¬ ∀ (V : Type u) [Countable V] (G : SimpleGraph V), UPConj G"
 },
 {
 "id": "011",
@@ -975,14 +975,14 @@ window.PB_PROBLEMS = [
 {
 "id": "082",
 "name": "Graham's Graph-Pebbling Product Conjecture",
-"cat": "open",
+"cat": "research",
 "note": "",
 "resolved": "",
 "msc": "05C76 Graph operations; 05C69 Dominating sets, independent sets, cliques",
 "area": "Graph theory",
 "sub": "",
-"summary": "A pebbling configuration assigns a nonnegative integer to each vertex of a graph. A legal move removes two pebbles from one vertex and adds one to an adjacent vertex. The pebbling number π(G) is the least n such that every configuration of n pebbles can place a pebble at any prescribed root using finitely many legal moves. Graham's conjecture asserts π(G □ H) ≤ π(G)π(H) for all finite connected simple graphs G and H, where □ is the Cartesian product. The threshold exists, and requiring exactly n or at least n pebbles gives the same number. The conjecture is open; the companion DISPROVE file asks for finite connected factors violating the inequality.",
-"lean": "theorem P082 : ∀ {V : Type u} {W : Type v} [Fintype V] [Fintype W] [DecidableEq V] [DecidableEq W] (G : SimpleGraph V) (H : SimpleGraph W), G.Connected → H.Connected → pebblingNumber (G □ H) ≤ pebblingNumber G * pebblingNumber H"
+"summary": "A pebbling configuration assigns a nonnegative integer to each vertex of a graph. A legal move removes two pebbles from one vertex and adds one to an adjacent vertex. The pebbling number π(G) is the least n such that every configuration of n pebbles can place a pebble at any prescribed root using finitely many legal moves. Graham's conjecture asserts π(G □ H) ≤ π(G)π(H) for all finite connected simple graphs G and H, where □ is the Cartesian product. The threshold exists, and requiring exactly n or at least n pebbles gives the same number. The conjecture was open until December 2026, when Gu posted a counterexample, with a Lean formalisation, in which one factor is K2; the challenge asks for finite connected factors violating the inequality.",
+"lean": "theorem P082 : ∃ (V : Type u) (W : Type v) (_ : Fintype V) (_ : Fintype W) (_ : DecidableEq V) (_ : DecidableEq W) (G : SimpleGraph V) (H : SimpleGraph W), G.Connected ∧ H.Connected ∧ pebblingNumber G * pebblingNumber H < pebblingNumber (G □ H)"
 },
 {
 "id": "083",
